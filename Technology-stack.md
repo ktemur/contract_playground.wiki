@@ -1,46 +1,47 @@
 
 **Blokchain** 
-Ethereum Platform
-Solidity 
-ethers
-openzeppelin
-0x
-Abi-gen
-Truffle
-Ganache
+* Ethereum Platform
+* Solidity 
+* ethers
+* openzeppelin
+* 0x
+* Abi-gen
+* Truffle
+* Ganache
 
 **BackEnd Core**
-lerna
-nodeJS
-nestJS
-Javascript
-typescript
-mocha
-chai  
-bycript
-ethers
-moongose
+* lerna
+* nodeJS
+* nestJS
+* Javascript
+* typescript
+* mocha
+* chai  
+* bycript
+* ethers
+* moongose
 
 **Backend KeyStore**
-nestJS
-axios
-ethers
+* nestJS
+* axios
+* ethers
 
 **BackEnd Listener**
-nestJS
-Rxjs
-Websocket
-Typescript
-Ethers
+* nestJS
+* Rxjs
+* Websocket
+* Typescript
+* Ethers
 
 **FrontEnd**
-ReactJS (React Hooks , )
-Ant Design React UI Framework (Html, css, javascript)
-Axios
-web3js
-ethers
+* ReactJS (React Hooks)
+* Ant Design React UI Framework (Html, css, javascript)
+* Axios
+* web3js
+* ethers
 
 **Other**
-mongoDB
-jwt
-Docker
+* mongoDB
+* jwt
+* Docker
+* Aws

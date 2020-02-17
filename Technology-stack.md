@@ -17,7 +17,7 @@
 * typescript
 * mocha
 * chai  
-* bycript
+* bcrypt
 * ethers
 * moongose
 

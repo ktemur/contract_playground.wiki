@@ -39,6 +39,7 @@
 * Axios
 * web3js
 * ethers
+* Global Hook Library
 
 **Other**
 * mongoDB

@@ -4,30 +4,30 @@ Ethereum haftalık gelişmeler buradan takip edilebilir.
 
 Proje ekosisteminde incelenmesi gereken teknolojiler.
 
-# Blokchain temel kavramlar
+###  Blokchain Temel Kavramlar
 Decentralization, Node, Consensus, Miners, Transections, Blocks, Signatures, SHA256 Hash, Ledger .. etc
 
-# Ethereum Temel Kavramlar
+###  Ethereum Temel Kavramlar
 Token, Smart Contract, ...
 
-Typescript
-Solidity
-Truffle (Compile, Test)
-Ganache
-FrontEnd Javascript Api’s : web3.js / ethers.js / web3-wrapper(typescript)
-OpenZeppelin
-Cryptology
-Wallet (accounts, public/private key consept)
-Evm
-0x
-ConsenSys
-Oracels
-Infura
-Monitoring ( EtherScan)
-Network Kurulum ( Geth )
+* Typescript
+* Solidity
+* Truffle (Compile, Test)
+* Ganache
+* FrontEnd Javascript Api’s : web3.js / ethers.js / web3-wrapper(typescript)
+* OpenZeppelin
+* Cryptology
+* Wallet (accounts, public/private key consept)
+* Evm
+* 0x
+* ConsenSys
+* Oracels
+* Infura
+* Monitoring ( EtherScan)
+* Network Kurulum ( Geth )
 
 
-# Contact Patterns
-Proxy Pattern
-Upgradeable Contracts
-Role based permission in Contracts
+### Contact Patterns
+* Proxy Pattern
+* Upgradeable Contracts
+* Role based permission in Contracts

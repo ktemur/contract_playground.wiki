@@ -10,6 +10,7 @@ Decentralization, Node, Consensus, Miners, Transections, Blocks, Signatures, SHA
 ###  Ethereum Temel Kavramlar
 Token, Smart Contract, ...
 
+### Diğer Önemli Teknoloji Konuları
 * Typescript
 * Solidity
 * Truffle (Compile, Test)

@@ -13,6 +13,7 @@ Token, Smart Contract, ...
 ### Diğer Önemli Teknoloji Konuları
 * Typescript
 * Solidity
+* NestJs
 * Truffle (Compile, Test)
 * Ganache
 * FrontEnd Javascript Api’s : web3.js / ethers.js / web3-wrapper(typescript)
@@ -27,6 +28,7 @@ Token, Smart Contract, ...
 * Infura
 * Monitoring ( EtherScan)
 * Network Kurulum ( Geth )
+* Privacy
 
 
 ### Contact Patterns

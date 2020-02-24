@@ -16,6 +16,7 @@ Token, Smart Contract, ...
 * Truffle (Compile, Test)
 * Ganache
 * FrontEnd Javascript Api’s : web3.js / ethers.js / web3-wrapper(typescript)
+* Token Standars
 * OpenZeppelin
 * Cryptology
 * Wallet (accounts, public/private key consept)

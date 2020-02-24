@@ -25,7 +25,6 @@ Token, Smart Contract, ...
 * 0x
 * ConsenSys
 * Oracels
-* Infura
 * Monitoring ( EtherScan)
 * Network Kurulum ( Geth )
 * Privacy

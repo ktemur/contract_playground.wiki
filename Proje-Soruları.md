@@ -21,6 +21,10 @@
 
 
 
-## Teknik Sorunlar
+## Teknik İyileştirmeler
+* Tüm contract eventleri dinlenmeli ve gerekli aksiyonlar alınmalı.
+* Contract error handling / debugging / logging ... üzerinde çalışılmalı.
+* Contract geliştirirken dikkat edilecek security practiceler araştırılmalı.
+* Contract performansı şimdilik 2. planda ama ileride çalışılacak bir konu (minimum gas harcama)
 
 

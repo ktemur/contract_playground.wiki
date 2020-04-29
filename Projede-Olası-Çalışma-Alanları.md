@@ -1,3 +1,7 @@
+
+
+* dağıtımda accepted edilen amount un updatei olabiliyor mu
+
 ## İzin / Yetki
 * İhraccı Custodylerden gelen bütün talebi görebilir mi ?
 * Custody Custodylerden gelen bütün talepleri görebilir mi ?
